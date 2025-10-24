@@ -1,0 +1,15 @@
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\bin\Debug\net9.0\JogoNumeroSorteado.exe
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\bin\Debug\net9.0\JogoNumeroSorteado.deps.json
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\bin\Debug\net9.0\JogoNumeroSorteado.runtimeconfig.json
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\bin\Debug\net9.0\JogoNumeroSorteado.dll
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\bin\Debug\net9.0\JogoNumeroSorteado.pdb
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\obj\Debug\net9.0\JogoNumeroSorteado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\obj\Debug\net9.0\JogoNumeroSorteado.AssemblyInfoInputs.cache
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\obj\Debug\net9.0\JogoNumeroSorteado.AssemblyInfo.cs
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\obj\Debug\net9.0\JogoNumeroSorteado.csproj.CoreCompileInputs.cache
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\obj\Debug\net9.0\JogoNumeroSorteado.sourcelink.json
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\obj\Debug\net9.0\JogoNumeroSorteado.dll
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\obj\Debug\net9.0\refint\JogoNumeroSorteado.dll
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\obj\Debug\net9.0\JogoNumeroSorteado.pdb
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\obj\Debug\net9.0\JogoNumeroSorteado.genruntimeconfig.cache
+C:\Users\lulub\source\repos\JogoNumeroSorteado\JogoNumeroSorteado\obj\Debug\net9.0\ref\JogoNumeroSorteado.dll
